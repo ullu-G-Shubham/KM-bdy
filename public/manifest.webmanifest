@@ -1,0 +1,11 @@
+{
+  "name": "Khushi Ji Birthday Universe",
+  "short_name": "Khushi ♡",
+  "description": "An interactive birthday universe crafted for Rasgulla Ji ♡",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0510",
+  "theme_color": "#0b0510",
+  "orientation": "portrait-primary"
+}
