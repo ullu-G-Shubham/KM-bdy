@@ -1,0 +1,60 @@
+export const E24_DATA = {
+  items: [
+    {
+      id: "f1",
+      emoji: "🖤👗",
+      title: "Classic Black Dress",
+      approveRoast: "100% Main Character! Red carpet ready 🔥",
+      rejectRoast: "Black dress reject?! Aaj mood alag hai lagta hai 😜",
+    },
+    {
+      id: "f2",
+      emoji: "🩳✨",
+      title: "Comfy Home Shorts",
+      approveRoast: "VIP Afternoon Nap + Comfort Queen approved! 🛏️",
+      rejectRoast: "Ghar pe shorts nahi toh kya gown pehenogi? 😂",
+    },
+    {
+      id: "f3",
+      emoji: "👓✨",
+      title: "Iconic Bada Gol Chashma",
+      approveRoast: "Trademark swag locked! Duniya HD me dekho 👓💛",
+      rejectRoast: "Chashma reject? Tamatar sir naraz ho jayenge 😂",
+    },
+    {
+      id: "f4",
+      emoji: "👜🌸",
+      title: "Aesthetic Tote Bag",
+      approveRoast: "KitKat aur 99.9% essentials rakhne ke liye best! 🍫",
+      rejectRoast: "Okay minimalist Queen, haath khali best!",
+    },
+    {
+      id: "f5",
+      emoji: "🍇👜",
+      title: "Angoor-Print Neon Purse",
+      approveRoast: "ARE YOU SURE?! Angoor print approve kar diya?! 🍇😱",
+      rejectRoast: "Instant Reject! Angoor door hi achhe hain ❌🍇",
+    },
+    {
+      id: "f6",
+      emoji: "👟🪩",
+      title: "Weird Neon Disco Shoes for Ullu Ji",
+      approveRoast: "Bechare Ullu Ji ko disco ball bana diya aaj 😂🦉",
+      rejectRoast: "Ullu Ji bach gaye aaj neon shoes se 😅",
+    },
+    {
+      id: "f7",
+      emoji: "🌹💛",
+      title: "Yellow Rose Hair Clip",
+      approveRoast: "Dosti + Yellow Rose = Pure Aesthetic Perfection 💛",
+      rejectRoast: "Koi na, hath me pakad lena rose 🌹",
+    },
+    {
+      id: "f8",
+      emoji: "🧥☁️",
+      title: "Cozy Oversized Hoodie",
+      approveRoast: "Cozy winter vibes + KitKat pocket ready! 🧸",
+      rejectRoast: "Hoodie nahi toh style full on rakho ✨",
+    },
+  ],
+};

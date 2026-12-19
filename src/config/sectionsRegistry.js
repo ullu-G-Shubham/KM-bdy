@@ -1,0 +1,180 @@
+import { lazy } from "react";
+import { TOTAL_MAIN_SECTIONS } from "./globalConfig";
+import { TOTAL_EXPLORE_SECTIONS } from "../sections/explore/khushiNagriData";
+export { TOTAL_MAIN_SECTIONS } from "./globalConfig";
+export {
+  EXPLORE_CATEGORIES,
+  EXPLORE_ITEMS,
+  TOTAL_EXPLORE_SECTIONS,
+} from "../sections/explore/khushiNagriData";
+
+export const MAIN_SECTIONS = [
+  {
+    number: 1,
+    id: "main-01",
+    navLabel: "01 ⚠️ Alert",
+    title: "System Storage Alert",
+    implemented: true,
+    component: lazy(() => import("../sections/main/01-alert")),
+  },
+  {
+    number: 2,
+    id: "main-02",
+    navLabel: "02 ✨ Welcome",
+    title: "Dreamy Birthday Welcome",
+    implemented: true,
+    component: lazy(() => import("../sections/main/02-welcome")),
+  },
+  {
+    number: 3,
+    id: "main-03",
+    navLabel: "03 🌟 Wish Stars",
+    title: "Catch Your 5 Birthday Stars",
+    implemented: true,
+    component: lazy(() => import("../sections/main/03-wish-stars")),
+  },
+  {
+    number: 4,
+    id: "main-04",
+    navLabel: "04 👀 4 Secrets",
+    title: "4 Cheezein Kabhi Nahi Dekhi",
+    implemented: true,
+    component: lazy(() => import("../sections/main/03-four-secrets")),
+  },
+  {
+    number: 5,
+    id: "main-05",
+    navLabel: "05 🎙️ Sundarta",
+    title: "Sundarta Research Lab",
+    implemented: true,
+    component: lazy(() => import("../sections/main/04-sundarta")),
+  },
+  {
+    number: 6,
+    id: "main-06",
+    navLabel: "06 🎭 Brahm?",
+    title: "Shayari & Runaway Quiz",
+    implemented: true,
+    component: lazy(() => import("../sections/main/05-brahm")),
+  },
+  {
+    number: 7,
+    id: "main-07",
+    navLabel: "07 🗺️ Journey",
+    title: "Starlight Friendship Timeline",
+    implemented: true,
+    component: lazy(() => import("../sections/main/06-journey")),
+  },
+  {
+    number: 8,
+    id: "main-08",
+    navLabel: "08 🎬 KM Reel",
+    title: "Tanu Sarart Sikhawa Theatre",
+    implemented: true,
+    component: lazy(() => import("../sections/main/07-km-reel")),
+  },
+  {
+    number: 9,
+    id: "main-09",
+    navLabel: "09 📸 Polaroids",
+    title: "Scrapbook & Comment Street",
+    implemented: true,
+    component: lazy(() => import("../sections/main/08-polaroids")),
+  },
+  {
+    number: 10,
+    id: "main-10",
+    navLabel: "10 🎂 Cake",
+    title: "Birthday Cake & Candles",
+    implemented: true,
+    component: lazy(() => import("../sections/main/09-cake")),
+  },
+  {
+    number: 11,
+    id: "main-11",
+    navLabel: "11 💌 Letter",
+    title: "Yellow-Rose Envelope & Finale",
+    implemented: true,
+    component: lazy(() => import("../sections/main/10-letter")),
+  },
+];
+
+export const EXPLORE_SECTION_REGISTRY = {
+  // Cat 1: E01 - E11
+  E01: lazy(() => import("../sections/explore/cat1-comedy/e01-sach-bolo")),
+  E02: lazy(() => import("../sections/explore/cat1-comedy/e02-call-ji")),
+  E03: lazy(() => import("../sections/explore/cat1-comedy/e03-choose-1")),
+  E04: lazy(() => import("../sections/explore/cat1-comedy/e04-genius")),
+  E05: lazy(() => import("../sections/explore/cat1-comedy/e05-radio-fm")),
+  E06: lazy(() => import("../sections/explore/cat1-comedy/e06-seedha")),
+  E07: lazy(() => import("../sections/explore/cat1-comedy/e07-translator")),
+  E08: lazy(() => import("../sections/explore/cat1-comedy/e08-wifu-tease")),
+  E09: lazy(() => import("../sections/explore/cat1-comedy/e09-adalat")),
+  E10: lazy(() => import("../sections/explore/cat1-comedy/e10-news")),
+  E11: lazy(() => import("../sections/explore/cat1-comedy/e11-story")),
+  // Cat 2: E12 - E15
+  E12: lazy(() => import("../sections/explore/cat2-internet/e12-gwogle")),
+  E13: lazy(() => import("../sections/explore/cat2-internet/e13-khushipedia")),
+  E14: lazy(() => import("../sections/explore/cat2-internet/e14-mood-panel")),
+  E15: lazy(() => import("../sections/explore/cat2-internet/e15-khushios")),
+  // Cat 3: E16 - E22
+  E16: lazy(() => import("../sections/explore/cat3-arcade/e17-catch-it")),
+  E17: lazy(() => import("../sections/explore/cat3-arcade/e18-clean-it")),
+  E18: lazy(() => import("../sections/explore/cat3-arcade/e20-bandar-sena")),
+  E19: lazy(() => import("../sections/explore/cat3-arcade/e21-echo-game")),
+  E20: lazy(() => import("../sections/explore/cat3-arcade/e24-fashion")),
+  E21: lazy(() => import("../sections/explore/cat3-arcade/e25-makeup")),
+  E22: lazy(() => import("../sections/explore/cat3-arcade/e27-baby-ullu")),
+  // Cat 4: E23 - E34
+  E23: lazy(() => import("../sections/explore/cat4-physics-art/e29-gravity-lab")),
+  E24: lazy(() => import("../sections/explore/cat4-physics-art/e32-fog-mirror")),
+  E25: lazy(() => import("../sections/explore/cat4-physics-art/e33-uv-room")),
+  E26: lazy(() => import("../sections/explore/cat4-physics-art/e35-perspective")),
+  E27: lazy(() => import("../sections/explore/cat4-physics-art/e36-origami-magic")),
+  E28: lazy(() => import("../sections/explore/cat4-physics-art/e37-tiny-world")),
+  E29: lazy(() => import("../sections/explore/cat4-physics-art/e39-free-spa-pond")),
+  E30: lazy(() => import("../sections/explore/cat4-physics-art/e40-nap-mixer")),
+  E31: lazy(() => import("../sections/explore/cat4-physics-art/e41-lab-fun")),
+  E32: lazy(() => import("../sections/explore/cat4-physics-art/e42-spin-it")),
+  E33: lazy(() => import("../sections/explore/cat4-physics-art/e43-dj-night")),
+  E34: lazy(() => import("../sections/explore/cat4-physics-art/e45-holo-card")),
+  // Cat 5: E35 - E46
+  E35: lazy(() => import("../sections/explore/cat5-quirks-media/e46-live-clock")),
+  E36: lazy(() => import("../sections/explore/cat5-quirks-media/e47-guruji")),
+  E37: lazy(() => import("../sections/explore/cat5-quirks-media/e48-reading")),
+  E38: lazy(() => import("../sections/explore/cat5-quirks-media/e49-kit-unbox")),
+  E39: lazy(() => import("../sections/explore/cat5-quirks-media/e50-menu")),
+  E40: lazy(() => import("../sections/explore/cat5-quirks-media/e51-locker")),
+  E41: lazy(() => import("../sections/explore/cat5-quirks-media/e52-multiverse")),
+  E42: lazy(() => import("../sections/explore/cat5-quirks-media/e54-darkroom")),
+  E43: lazy(() => import("../sections/explore/cat5-quirks-media/e56-cube")),
+  E44: lazy(() => import("../sections/explore/cat5-quirks-media/e57-magic-view")),
+  E45: lazy(() => import("../sections/explore/cat5-quirks-media/e58-gallery")),
+  E46: lazy(() => import("../sections/explore/cat5-quirks-media/e59-golden-heart")),
+  // Cat 6: E47 - E55
+  E47: lazy(() => import("../sections/explore/cat6-gifts-finale/e61-rip-gift")),
+  E48: lazy(() => import("../sections/explore/cat6-gifts-finale/e62-vip-gift")),
+  E49: lazy(() => import("../sections/explore/cat6-gifts-finale/e64-open-when")),
+  E50: lazy(() => import("../sections/explore/cat6-gifts-finale/e65-wind-chimes")),
+  E51: lazy(() => import("../sections/explore/cat6-gifts-finale/e67-fireflies")),
+  E52: lazy(() => import("../sections/explore/cat6-gifts-finale/e69-piano")),
+  E53: lazy(() => import("../sections/explore/cat6-gifts-finale/e70-wishes")),
+  E54: lazy(() => import("../sections/explore/cat6-gifts-finale/e71-wrapped-26")),
+  E55: lazy(() => import("../sections/explore/cat6-gifts-finale/e72-capsule")),
+};
+
+export const VAULT_REGISTRY = {
+  "vault-1": lazy(() => import("../sections/vaults/vault-1")),
+  "vault-2": lazy(() => import("../sections/vaults/vault-2")),
+  "vault-3": lazy(() => import("../sections/vaults/vault-3")),
+  "vault-4": lazy(() => import("../sections/vaults/vault-4")),
+  "vault-5": lazy(() => import("../sections/vaults/vault-5")),
+};
+
+export const EXPLORE_WORLD_META = {
+  id: "explore-world",
+  navLabel: "🌍 Explore",
+  title: "Khushi Nagri — Night Town World",
+  description: `Explore landmarks, ${TOTAL_EXPLORE_SECTIONS} interactive surprises, hidden NPCs & 5 Royal Secret Vaults!`,
+  unlockedAfterMain: 10,
+};
