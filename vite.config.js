@@ -76,5 +76,5 @@ function bgPlaylistManifestPlugin() {
 
 export default defineConfig({
   plugins: [react(), tailwindcss(), bgPlaylistManifestPlugin()],
-  base: process.env.CF_PAGES ? "/" : "/Khushi-Nagari/",
+  base: process.env.CF_PAGES ? "/" : "/KM-bdy/",
 });
